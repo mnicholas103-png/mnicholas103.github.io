@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mike Nicholas | IT Support Specialist</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --primary:#2563eb;
+    --dark:#0f172a;
+    --light:#f8fafc;
+    --gray:#64748b;
+    --border:#e2e8f0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#ffffff;
+    color:var(--dark);
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+section{
+    padding:80px 0;
+}
+
+h1,h2,h3{
+    line-height:1.2;
+}
+
+h2{
+    margin-bottom:30px;
+    font-size:2rem;
+}
+
+p{
+    margin-bottom:1rem;
+}
+
+/* HERO */
+.hero{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    margin-bottom:10px;
+}
+
+.hero h3{
+    color:#93c5fd;
+    font-weight:400;
+    margin-bottom:25px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:0 auto 35px;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 24px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s ease;
+    margin:5px;
+}
+
+.btn-primary{
+    background:var(--primary);
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#1d4ed8;
+}
+
+.btn-outline{
+    border:2px solid white;
+    color:white;
+}
+
+.btn-outline:hover{
+    background:white;
+    color:var(--dark);
+}
+
+/* ABOUT */
+.about{
+    background:#fff;
+}
+
+/* CERTIFICATIONS */
+.cert-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.cert-card{
+    padding:25px;
+    border:1px solid var(--border);
+    border-radius:12px;
+    background:white;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.04);
+}
+
+/* PROJECTS */
+.projects{
+    background:var(--light);
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:24px;
+}
+
+.project-card{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+.project-card h3{
+    margin-bottom:10px;
+}
+
+/* SKILLS */
+.skills-wrapper{
+    display:grid;
+    gap:30px;
+}
+
+.skill-group h3{
+    margin-bottom:15px;
+}
+
+.badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.badge{
+    background:#eff6ff;
+    color:#1d4ed8;
+    padding:10px 15px;
+    border-radius:999px;
+    font-size:.9rem;
+    font-weight:600;
+}
+
+/* RESUME */
+.resume{
+    text-align:center;
+    background:#fff;
+}
+
+/* CONTACT */
+.contact{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+}
+
+.contact a{
+    color:#93c5fd;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    color:#94a3b8;
+    background:#020617;
+    font-size:.9rem;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    h2{
+        font-size:1.8rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="container">
+
+        <h1>Mike Nicholas</h1>
+
+        <h3>IT Support Specialist | CompTIA A+ Certified</h3>
+
+        <p>
+            Helping users solve technical problems, support Microsoft 365
+            environments, troubleshoot Windows systems, and create clear
+            technical documentation.
+        </p>
+
+        <a href="resume.pdf" class="btn btn-primary">
+            Download Resume
+        </a>
+
+        <a href="https://linkedin.com" class="btn btn-outline">
+            LinkedIn
+        </a>
+
+    </div>
+</header>
+
+<section class="about">
+    <div class="container">
+
+        <h2>About Me</h2>
+
+        <p>
+            I'm an IT Support Specialist with experience troubleshooting
+            hardware, software, networking, and Microsoft 365 environments.
+            I enjoy solving technical problems, improving user experiences,
+            and creating documentation that helps both users and support teams.
+        </p>
+
+        <p>
+            Currently seeking opportunities to continue growing in IT support,
+            systems administration, cloud technologies, and enterprise
+            infrastructure.
+        </p>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2>Certifications</h2>
+
+        <div class="cert-grid">
+
+            <div class="cert-card">
+                <h3>CompTIA A+</h3>
+                <p>Certified</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>Microsoft 365</h3>
+                <p>Future Certification Goal</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>Network+</h3>
+                <p>Future Certification Goal</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="projects">
+    <div class="container">
+
+        <h2>Featured Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <h3>Enterprise Network Design</h3>
+                <p>
+                    Designed and documented an enterprise network topology
+                    for a pharmaceutical organization, including routing,
+                    switching, segmentation, and infrastructure planning.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Microsoft 365 Administration</h3>
+                <p>
+                    Experience supporting Outlook, Teams, user account
+                    management, mailbox troubleshooting, and Microsoft 365
+                    user environments.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Technical Documentation</h3>
+                <p>
+                    Developed support documentation, troubleshooting guides,
+                    and procedural workflows to improve efficiency and user
+                    experience.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills-wrapper">
+
+            <div class="skill-group">
+                <h3>Operating Systems</h3>
+                <div class="badges">
+                    <span class="badge">Windows 10</span>
+                    <span class="badge">Windows 11</span>
+                    <span class="badge">Windows Server</span>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3>Microsoft Technologies</h3>
+                <div class="badges">
+                    <span class="badge">Microsoft 365</span>
+                    <span class="badge">Outlook</span>
+                    <span class="badge">Teams</span>
+                    <span class="badge">Entra ID</span>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3>Networking</h3>
+                <div class="badges">
+                    <span class="badge">TCP/IP</span>
+                    <span class="badge">DNS</span>
+                    <span class="badge">DHCP</span>
+                    <span class="badge">VPN</span>
+                    <span class="badge">Troubleshooting</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="resume">
+    <div class="container">
+
+        <h2>Resume</h2>
+
+        <p>
+            Download my latest resume to learn more about my experience,
+            certifications, and technical background.
+        </p>
+
+        <br>
+
+        <a href="resume.pdf" class="btn btn-primary">
+            Download Resume
+        </a>
+
+    </div>
+</section>
+
+<section class="contact">
+    <div class="container">
+
+        <h2>Contact</h2>
+
+        <p>Email: mike@mikenicholas.me</p>
+
+        <p>
+            LinkedIn:
+            <a href="https://linkedin.com">
+                View Profile
+            </a>
+        </p>
+
+        <p>
+            Website:
+            <a href="https://mikenicholas.me">
+                mikenicholas.me
+            </a>
+        </p>
+
+    </div>
+</section>
+
+<footer class="footer">
+    © 2026 Mike Nicholas | IT Support Specialist
+</footer>
+
+</body>
+</html>
